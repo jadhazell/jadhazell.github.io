@@ -226,41 +226,6 @@ a.abstract-link span {
   }
 }
 
-/* Featured project banner (HouseholdBench) */
-.feature-banner {
-  margin: 0 0 28px;
-  padding: 16px 20px 14px;
-  background: var(--burgundy-tint);
-  border-left: 4px solid var(--burgundy);
-  border-radius: 4px;
-}
-
-.feature-banner p {
-  margin: 0 0 6px;
-}
-
-.feature-kicker {
-  color: var(--burgundy-dark);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-}
-
-.feature-title {
-  color: var(--ink);
-  font-size: 21px;
-  font-weight: 600;
-  line-height: 1.3;
-}
-
-.feature-title a {
-  font-weight: 700;
-}
-
-.feature-cta {
-  margin-bottom: 0 !important;
-}
 
 .cta-link {
   display: inline-block;
